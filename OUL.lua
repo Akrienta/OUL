@@ -1,3 +1,6 @@
+-- Exploiting is stricly against Roblox's TOS and is bannable, please take caution.
+-- Works on most executor such as volt, potassium, madium, real. XENO SKIDS THE SCRIPT WONT WORK
+
 local II0l0ojjO=(getfenv and getfenv(1)) or _ENV or _G
 local lloiLL,lOilol00Ol=string.byte,string.char
 local function ljiLoOlL(ii11O0Io,Lj10l0Il0jLl)
