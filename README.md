@@ -42,4 +42,4 @@ Menu ---
 
 DISCLAIMER
 - Exploiting is stricly against Roblox's TOS and is bannable, please take caution.
-- Works on most executor such as volt, potassium, madium, real. XENO SKIDS THE SCRIPT WONT WORK
+- Works on most executorS such as volt, potassium, madium, real. XENO SKIDS THE SCRIPT WONT WORK
