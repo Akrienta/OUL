@@ -1,10 +1,15 @@
 # OUL 
 
-Universal Cheat Script For Roblox
+Universal Script For Roblox
 
 Showcase:
 
 https://youtu.be/rl1pWigJ8eU
+
+
+DISCLAIMER
+- Exploiting is stricly against Roblox's TOS and is bannable, please take caution.
+- Works on most executorS such as volt, potassium, madium, real. XENO SKIDS THE SCRIPT WONT WORK
 
 Combat ---
 - Aimbot -- Prediction, Pull Strength, Fov Circle
@@ -38,8 +43,3 @@ Menu ---
 - Keybind Editor - (Lets The User Change Keybinds That Toggle Or Activate Selected Actions)
 - ShowKeybinds - (Shows A List Of The Keybinds Attached To Actions)
 - ShowWaterMark - (Shows The OUL Logo And The Clients FPS And Ping)
-
-
-DISCLAIMER
-- Exploiting is stricly against Roblox's TOS and is bannable, please take caution.
-- Works on most executorS such as volt, potassium, madium, real. XENO SKIDS THE SCRIPT WONT WORK
